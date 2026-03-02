@@ -1,0 +1,25 @@
+Quiz App (performancetask1)
+
+Run instructions:
+1. Unzip and change into the project folder.
+2. Run `npm install` to install dependencies.
+3. Run `npm run dev` to start the dev server.
+4. Open http://localhost:5173/ in a browser.
+
+What this submission demonstrates:
+- Input: mouse clicks on answer buttons and keyboard shortcuts (press number keys 1..)
+- Output: on-screen UI (questions, score, results)
+- List usage: `questions` array and `map` over `choices`
+- Function with parameter: `handleAnswer(i)` called from click and keyboard handlers
+- Conditional logic: `if` checks for correctness, screen state, etc.
+- Loop: explicit `for` loop computing `totalChoices` (in `src/App.jsx`)
+- Comments: clarifying comments included in `src/App.jsx`
+
+Files to review (key):
+- src/App.jsx
+- src/main.jsx
+- index.html
+- package.json
+- README.md
+
+Note: `node_modules/` is intentionally excluded from the zip to reduce size.
